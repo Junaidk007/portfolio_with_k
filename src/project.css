@@ -1,0 +1,71 @@
+#project {
+    padding: 5rem;
+}
+
+.card {
+    width: 15rem;
+    overflow: hidden;
+    border: 1px solid black;
+    border-radius: 1rem;
+    transition: linear 0.2s ;
+    flex: 0 0 auto;
+}
+
+.card:hover {
+    transform: scale(0.95);
+}
+
+
+.cardContainer {
+    display: flex;
+    justify-content: space-around;
+    gap: 1rem;
+    overflow-x: scroll;
+    width: 100%;
+}
+
+.cardContainer::-webkit-scrollbar {
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .imgBox {
+    overflow: hidden;
+    height: 200px;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 1px solid black;
+}
+.card-img {
+    width: 100%;
+}
+
+.card-body {
+    padding: 1rem;
+} */
+
+/* .card-text {
+
+}
+
+.card-title {
+
+} */

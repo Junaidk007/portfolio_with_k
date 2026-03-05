@@ -1,0 +1,10 @@
+#skill {
+    padding: 5rem;
+}
+
+#skill div {
+    margin: 1rem;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}

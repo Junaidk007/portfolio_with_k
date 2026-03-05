@@ -1,0 +1,24 @@
+.img {
+    height: 150px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    border-bottom: 1px solid black;
+}
+
+.descriptionBox {
+    padding: 1rem;
+}
+
+.title {
+    margin: 0;
+}
+
+.descriptionBox a {
+    text-decoration: none;
+    margin-right: 1rem;
+    background-color: black;
+    color: white;
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+}

@@ -1,0 +1,23 @@
+body {
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+}
+
+
+#root {
+    display: flex;
+    height: 100dvh;
+    overflow: hidden;
+    background-image: url("minimalist-background.avif");
+    background-size: cover;
+}
+
+.mainBox{
+    flex-grow: 1;
+    overflow-y: scroll;
+}
+
+.mainBox::-webkit-scrollbar {
+    display: none;
+}

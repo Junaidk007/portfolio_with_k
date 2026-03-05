@@ -1,0 +1,30 @@
+#nav {
+    padding: 1rem;
+    background-color: #e1a8ff;
+    position: absolute;
+    height: 100%;
+    transform: translateX(-7rem);
+    transition: linear 0.5s;   
+}
+
+#nav:hover {
+    transform: translateX(0px);
+}
+
+
+.listCont ul li {
+    list-style: none;
+}
+
+
+
+/* .navMain {
+    display: flex;
+    justify-content: space-between;
+}
+
+.listCont ul {
+    display: flex;
+    justify-content: space-around;
+    gap: 3rem;
+} */

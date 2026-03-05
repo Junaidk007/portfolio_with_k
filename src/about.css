@@ -1,0 +1,36 @@
+.information {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10rem;
+}
+
+.imgCircle {
+    display: flex;
+    align-items: center;
+}
+
+.imgCircle img {
+    width: 200px;
+    border-radius: 50%;
+}
+
+.profile {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.bio {
+    width: 50%;
+    min-width: 426px;
+    line-height: 2rem;
+}
+
+.contact {
+    width: 40%;
+}
+
+.about {
+    width: 60%;
+}
